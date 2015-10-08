@@ -2,7 +2,7 @@ Welcome! Below you will find an overview of the development status and mission o
 
 ## Special Note
 
-While Tephra will make your life easier right away if you need to generate transposon annotations, it is in the early stages of development. Do not worry though, the project is public because certain features are well-tested and stable. However, there are some ambitious goals of this project that have not yet been obtained, so please keep an eye on the project for further updates.
+While Tephra will make your life easier right away if you need to generate transposon annotations, it is in the early stages of development. The project is public because certain features are well-tested and stable. However, there are some ambitious goals of this project that have not yet been obtained, so please see below for the current progress.
 
 ## Usage
 
@@ -17,15 +17,15 @@ It is possible to run `tephra` for annotating just one type of transposon, or al
               help: display a command's help screen
 
       classifyltrs: Classify LTR retrotransposons into superfamilies and families.
-   classifytirs: Classify TIR transposons into superfamilies.
-  findhelitrons: Find Helitons in a genome assembly.
-       findltrs: Find LTR retrotransposons in a genome assembly.
-       findtirs: Find TIR transposons in a genome assembly.
-      findtrims: Find TRIM retrotransposons in a genome assembly.
-      illrecomb: Characterize the distribution of illigetimate recombination in a genome.
-         ltrage: Calculate the age distribution of LTR retrotransposons.
-        maskref: Mask a reference genome with transposons.
-        sololtr: Find solo-LTRs in a genome assembly.
+      classifytirs: Classify TIR transposons into superfamilies.
+     findhelitrons: Find Helitons in a genome assembly.
+          findltrs: Find LTR retrotransposons in a genome assembly.
+          findtirs: Find TIR transposons in a genome assembly.
+         findtrims: Find TRIM retrotransposons in a genome assembly.
+         illrecomb: Characterize the distribution of illigetimate recombination in a genome.
+            ltrage: Calculate the age distribution of LTR retrotransposons.
+           maskref: Mask a reference genome with transposons.
+           sololtr: Find solo-LTRs in a genome assembly.
 
 As you can see, typing the command shows the available subcommands....
 
