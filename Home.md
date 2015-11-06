@@ -4,31 +4,6 @@ Welcome! Below you will find an overview of the development status and mission o
 
 While Tephra will make your life easier right away if you need to generate transposon annotations, it is in the early stages of development. The project is public because certain features are well-tested and stable. However, there are some ambitious goals of this project that have not yet been obtained, so please see below for the current progress.
 
-## Usage
-
-It is possible to run `tephra` for annotating just one type of transposon, or all known transposons. Let's see what this would look like.
-
-    $ tephra
-       tephra <command> 
-
-    Available commands:
-
-          commands: list the application's commands
-              help: display a command's help screen
-
-      classifyltrs: Classify LTR retrotransposons into superfamilies and families.
-      classifytirs: Classify TIR transposons into superfamilies.
-     findhelitrons: Find Helitons in a genome assembly.
-          findltrs: Find LTR retrotransposons in a genome assembly.
-          findtirs: Find TIR transposons in a genome assembly.
-         findtrims: Find TRIM retrotransposons in a genome assembly.
-         illrecomb: Characterize the distribution of illigetimate recombination in a genome.
-            ltrage: Calculate the age distribution of LTR retrotransposons.
-           maskref: Mask a reference genome with transposons.
-           sololtr: Find solo-LTRs in a genome assembly.
-
-As you can see, typing the command shows the available subcommands....
-
 ## Status
 Command `tephra findltrs`
  - [x] Find all non-overlapping LTR-RTs under strict and relaxed conditions
@@ -84,7 +59,7 @@ Command `tephra classifyltrs`
  - [x] Create FASTA files of exemplars for each LTR-RT family
  - [x] clean up logs and intermediate files from vmatch (dbluster-*)
  - [x] combine domain organization from both strands (if the same)?
- - [ ] add classifications to GFF Name attribute
+ - [ ] add family classifications to GFF Name attribute and update with age
 
 Command `tephra classifytirs`
  - [x] Classify 'best' TIR elements into superfamilies based on domain content, TSD, and/or motif
@@ -95,6 +70,7 @@ Meta
  - [ ] documentation
  - [ ] reduce LTRs/TRIMs....perhaps when combining all GFFs
  - [ ] save tnp (transposase) matching ltr-rts and search for cacta tes..or just add as putative classII
+ - [ ] Add subcommand to merge all GFFs
 
 ## Development
 
