@@ -6,7 +6,7 @@ While Tephra will make your life easier right away if you need to generate trans
 
 ## Status
 
-[TODO](https://github.com/sestaton/tephra/blob/master/TODO.md)
+To contribute or simply view the progress, see the [TODO](https://github.com/sestaton/tephra/blob/master/TODO.md) file in the root of the distribution. 
 
 ## Development
 
