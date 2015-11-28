@@ -16,12 +16,15 @@ This project uses the following programs:
 
 <table>
 <tr><th>Tool</th><th>Description</th></tr>
-<tr><th><a href="https://github.com/sestaton/transposome-scripts/blob/master/sample_reads.pl">sample_reads.pl</a></th><td>Randomly sample a FASTA or FASTQ file for a desired number of sequences.</td></tr>
-<tr><th><a href="https://github.com/sestaton/transposome-scripts/blob/master/get_seqs_from_list.pl">get_seqs_from_list.pl</a></th><td>Pull sequences from a file given a file of sequence IDs.</td></tr>
-<tr><th><a href="https://github.com/sestaton/transposome-scripts/blob/master/sample_and_interleave_pairs.pl">sample_and_interleave_pairs.pl</a></th><td>Sample reads from both pairs of a paired-end read and interleave them for input to Transposome.</td></tr>
-<tr><th><a href="https://github.com/sestaton/transposome-scripts/blob/master/permute_graph_edges.pl">permute_graph_edges.pl</a></th><td>Test a range of parameters for filtering pairwise matches to graph edges.</td></tr>
-<tr><th><a href="https://github.com/sestaton/transposome-scripts/blob/master/permute_cluster_joining.pl">permute_cluster_joining.pl</a></th><td>Vary the threshold for joining clusters.</td></tr>
-<tr><th><a href="https://github.com/sestaton/transposome-scripts/blob/master/format_database.pl">format_database.pl</a></th><td>Format a FASTA file of repeat sequences for use with Transposome.</td></tr>
-<tr><th><a href="https://github.com/sestaton/transposome-scripts/blob/master/select_database_species.pl">select_database_species.pl</a></th><td>Select all sequences from a given species from a repeat database.</td></tr>
-<tr><th><a href="https://github.com/sestaton/transposome-scripts/blob/master/full_analysis_with_varying_coverage.pl">full_analysis_with_varying_coverage.pl</a></th><td>Cluster and annotate sequences with varying genome coverage.</td></tr>
+<tr><th><a href="http://abacus.gene.ucl.ac.uk/software/paml.html">PAML</a></th><td>Used for calculating insertion times</td></tr>
+<tr><th><a href="http://www.clustal.org/clustal2">Clustalw2</a></th><td>Used for alignment to calculate insertion times</td></tr>
+<tr><th><a href="http://hmmer.org/">HMMER</a></th><td>Coding domain classification</td></tr>
+<tr><th><a href="http://sourceforge.net/projects/helitronscanner/">HelitronScanner</a></th><td>For Helitron discovery</td></tr>
+<tr><th><a href="http://darwin.informatics.indiana.edu/cgi-bin/evolution/nonltr/nonltr.pl">MGEScan-nonLTR</a></th><td>The non-LTR retrotransposon finding component of Tephra is a re-write of MGEScan-nonLTR and some of the source is used in this project</td></tr>
+<tr><th><a href="http://http://drive5.com/muscle/">MUSCLE</a></th><td>Used for inferring patterns of deletion</td></tr>
+<tr><th><a href="http://vmatch.de">Vmatch</a></th><td>Used for family-level classifications</td></tr>
+<tr><th><a href="http://genometools.org">GenomeTools</a></th><td>Used for LTR and TIR discovery</td></tr>
+<tr><th><a href="http://emboss.sourceforge.net/">EMBOSS</a></th><td>Utilities for sequence manipulation and domain finding</td></tr>
+<tr><th><a href="http://htslib.org">Samtools</a></th><td>Used for indexing/extracting sequences</td></tr>
+<tr><th><a href="http://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download">BLAST</a></th><td>Used for similarity searches to classify unknown repeats (those that have no recognizable coding domains or motifs)</td></tr>
 </table>
