@@ -1,8 +1,5 @@
 Welcome! Below you will find an overview of the development status and mission of this project.
 
-## Special Note
-
-While Tephra will make your life easier right away if you need to generate transposon annotations, it is in the early stages of development. The project is public because certain features are well-tested and stable. However, there are some ambitious goals of this project that have not yet been obtained, so please see below for the current progress.
 
 ## Status
 
