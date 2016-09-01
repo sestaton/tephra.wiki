@@ -19,6 +19,6 @@ This project uses the following programs:
 The following databases are used:
 <table>
 <tr><th>Database</th><th>Description</th></tr>
-<tr><th><a href="http://lowelab.ucsc.edu/GtRNAdb/download.html">Genomic tRNA Databse</a></th><td>Used for predicting PBSs in LTR-RTs</td></tr>
-<tr><th><a href="http://pfam.xfam.org/">Pfam</a></th><td>Coding domain identification</td></tr>
+<tr><th><a href="http://lowelab.ucsc.edu/GtRNAdb/download.html">Genomic tRNA Databse</a></th><td>Used for predicting primer-binding sites (PBS) in LTR retrotransposons/td></tr>
+<tr><th><a href="http://pfam.xfam.org/">Pfam</a></th><td>HMM database of protein families used for coding domain identification</td></tr>
 </table>
