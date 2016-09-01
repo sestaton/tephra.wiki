@@ -4,7 +4,6 @@ This project uses the following programs:
 <table>
 <tr><th>Tool</th><th>Description</th></tr>
 <tr><th><a href="http://abacus.gene.ucl.ac.uk/software/paml.html">PAML</a></th><td>Used for calculating insertion times</td></tr>
-<tr><th><a href="http://www.clustal.org/clustal2">Clustalw2</a></th><td>Used for alignment to calculate insertion times</td></tr>
 <tr><th><a href="http://hmmer.org/">HMMER</a></th><td>Coding domain classification</td></tr>
 <tr><th><a href="http://sourceforge.net/projects/helitronscanner/">HelitronScanner</a></th><td>For Helitron discovery</td></tr>
 <tr><th><a href="http://darwin.informatics.indiana.edu/cgi-bin/evolution/nonltr/nonltr.pl">MGEScan-nonLTR</a></th><td>The non-LTR retrotransposon finding component of Tephra is a re-write of MGEScan-nonLTR and some of the source is used in this project</td></tr>
