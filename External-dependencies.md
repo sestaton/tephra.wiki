@@ -1,4 +1,4 @@
-Tephra uses quite a few external programs, but the hope is that you have to do as little as possible to get things working. Below is a list of dependencies and their brief role. Note that you **do not** have to install these manually. The table here is for acknowledgment mainly, and to get me something visually I can work towards trimming down.
+Tephra uses quite a few external programs, but the hope is that you have to do as little as possible to get things working. Below is a list of dependencies and their brief role. Note that you **do not** have to install these manually, except for MUSCLE and Vmatch. The table here is for acknowledgement mainly, and to get me something visually I can work towards trimming down.
 
 This project uses the following programs:
 <table>
