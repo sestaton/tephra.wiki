@@ -76,7 +76,7 @@ Shown below is the configuration file which I will describe in detail on this pa
     tirage:
       - all:              NO
 
-The first thing to notice at the top of this document is the URL of this page which you can always refer back to for a description of the configuration. To help you understand this configuration file lets take a look at the Tephra subcommands and their description (you can type `tephra` at the command line for a more information):
+The first thing to notice at the top of this document is the URL of this page which you can always refer back to for a description of the configuration. To help you understand this configuration file lets take a look at the Tephra subcommands and their description (you can type `tephra` at the command line for more information):
 
                all: Run all subcommands and generate annotations for all transposon types.
        classifyltrs: Classify LTR retrotransposons into superfamilies and families.
@@ -96,7 +96,7 @@ The first thing to notice at the top of this document is the URL of this page wh
 
 You can see that most of the command names start with "find" and these are for finding a particular transposon type. The other commands are for analyzing the transposons that are discovered. The important thing to note is that the command names match the sections in the configuration file, which allows you to tune the parameters for each command. With that point in mind we can now move on to describing the purpose of each line in the configuration. I've separated out each section of this file below.
 
-    all:
+# all
           - logfile:          tephra_tair10_full.log
           - genome:           TAIR10_chr1-5.fas
           - outfile:          TAIR10_chr1-5_tephra_transposons.gff3
