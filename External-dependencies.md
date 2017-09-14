@@ -8,7 +8,7 @@ This project uses the following programs:
 <tr><th><a href="http://sourceforge.net/projects/helitronscanner/">HelitronScanner</a></th><td>For Helitron discovery</td></tr>
 <tr><th><a href="http://darwin.informatics.indiana.edu/cgi-bin/evolution/nonltr/nonltr.pl">MGEScan-nonLTR</a></th><td>The non-LTR retrotransposon finding component of Tephra is a re-write of MGEScan-nonLTR and some of the source is used in this project</td></tr>
 <tr><th><a href="http://http://drive5.com/muscle/">MUSCLE</a></th><td>Used for inferring patterns of deletion</td></tr>
-<tr><th><a href="http://vmatch.de">Vmatch</a></th><td>Used for family-level classifications</td></tr>
+<tr><th><a href="http://vmatch.de">Vmatch</a></th><td>Used for family-level classifications and masking</td></tr>
 <tr><th><a href="http://genometools.org">GenomeTools</a></th><td>Used for LTR and TIR discovery</td></tr>
 <tr><th><a href="http://emboss.sourceforge.net/">EMBOSS</a></th><td>Utilities for sequence manipulation and domain finding</td></tr>
 <tr><th><a href="http://htslib.org">Samtools</a></th><td>Used for indexing/extracting sequences</td></tr>
