@@ -76,7 +76,7 @@ Shown below is the configuration file which I will describe in detail on this pa
     tirage:
       - all:              NO
 
-The first thing to notice at the top of this document is the URL of this page which you can always refer back to for a description of the configuration. To help you understand this configuration file lets take a look at the Tephra subcommands and their description:
+The first thing to notice at the top of this document is the URL of this page which you can always refer back to for a description of the configuration. To help you understand this configuration file lets take a look at the Tephra subcommands and their description (you can type `tephra` at the command line for a more information):
 
                all: Run all subcommands and generate annotations for all transposon types.
        classifyltrs: Classify LTR retrotransposons into superfamilies and families.
