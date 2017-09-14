@@ -1,4 +1,8 @@
-At the root of the distribution is a `config` folder which contains the main Tephra configuration. This file can viewed on github from [this link](https://raw.githubusercontent.com/sestaton/tephra/master/config/tephra_config.yml). From the command line, you can type the following command to fetch the configuration file:
+Before I dive into the usage of Tephra I'd like to briefly explain the intended usage. Essentially, Tephra is for finding transposons and analyzing patterns of genome evolution. The goal is for this tool to be generally applicable to finding transposons of any type in any genome. This is a major challenge given the diversity of transposons and also the variation of forms within a single transposon type. For this reason it is necessary to be able to fine tune the search parameters, and this is what the Tephra configuration file is designed to enable. For most eukaryotic species, it is advised to run the `tephra all` command, which will search for all major transposon types and analyze the patterns of evolution of those elements. This is the scenario I will describe on this page. For some species, yeast for example, it may make sense to only search for LTR retrotransposons, or you may only be interested in finding Helitrons. I will describe those use cases in the future, but for now lets focus on the situation where you want to find all transposons in a genome and describe the evolution of those elements.
+
+## CONFIGURING THE SEARCH PARAMETERS
+
+At the root of the distribution is a `config` folder which contains the main Tephra configuration file. This file can viewed on github from [this link](https://raw.githubusercontent.com/sestaton/tephra/master/config/tephra_config.yml). From the command line, you can type the following command to fetch the configuration file:
 
     wget https://git.io/v5HFq
 
@@ -72,4 +76,34 @@ Shown below is the configuration file which I will describe in detail on this pa
     tirage:
       - all:              NO
 
-The first thing to notice at the top of this document is the URL of this page which you can always refer back to for a description of the configuration.
+The first thing to notice at the top of this document is the URL of this page which you can always refer back to for a description of the configuration. To help you understand this configuration file lets take a look at the Tephra subcommands and their description:
+
+               all: Run all subcommands and generate annotations for all transposon types.
+       classifyltrs: Classify LTR retrotransposons into superfamilies and families.
+       classifytirs: Classify TIR transposons into superfamilies.
+      findfragments: Search a masked genome with a repeat database to find fragmented elements.
+      findhelitrons: Find Helitons in a genome assembly.
+           findltrs: Find LTR retrotransposons in a genome assembly.
+        findnonltrs: Find non-LTR retrotransposons in a genome assembly.
+           findtirs: Find TIR transposons in a genome assembly.
+          findtrims: Find TRIM retrotransposons in a genome assembly.
+          illrecomb: Characterize the distribution of illegitimate recombination in a genome.
+             ltrage: Calculate the age distribution of LTR retrotransposons.
+            maskref: Mask a reference genome with transposons.
+         reannotate: Transfer annotations from a reference set of repeats to Tephra annotations.
+            sololtr: Find solo-LTRs in a genome assembly.
+             tirage: Calculate the age distribution of TIR transposons.
+
+You can see that most of the command names start with "find" and these are for finding a particular transposon type. The other commands are for analyzing the transposons that are discovered. The important thing to note is that the command names match the sections in the configuration file, which allows you to tune the parameters for each command. With that point in mind we can now move on to describing the purpose of each line in the configuration. I've separated out each section of this file below.
+
+    all:
+          - logfile:          tephra_tair10_full.log
+          - genome:           TAIR10_chr1-5.fas
+          - outfile:          TAIR10_chr1-5_tephra_transposons.gff3
+          - repeatdb:         repbase1801_athaliana.fasta 
+          - trnadb:           TephraDB
+          - hmmdb:            TephraDB
+          - threads:          24
+          - clean:            YES
+          - debug:            NO
+          - subs_rate:        1e-8
