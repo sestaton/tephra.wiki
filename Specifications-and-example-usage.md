@@ -111,8 +111,12 @@ You can see that most of the command names start with "find" and these are for f
 The 'all' section of the configuration file is the most important because this is where you specify which files you run the analysis on and which files to write the results to. Each entry will be described briefly:
 
  -`logfile` - the main file for logging progress and results. This will indicate the result files from each step and allow you to monitor the analysis.
-- `genome` - the genome in FASTA format to be used for finding transposons.
-- `outfile` - the name of the GFF3 file to store all of the resulting transposon annotations.
-- `repeatdb` - the name of a database of repetitive elements in FASTA format to be used for making similarity-based comparisons.
-- `trnadb` - the name of database of tRNA sequences in FASTA format to be use for finding primer-binding sites of LTR retrotransposons. Leave as "TephraDB" (Tephra's custom database) unless you want to provide your own database.
-- `hmmdb` - the name of the HHM database of transposon-related protein profiles. Leave as "TephraDB" (Tephra's custom database) unless you want to provide your own database.
+- `genome` - The genome in FASTA format to be used for finding transposons.
+- `outfile` - The name of the GFF3 file to store all of the resulting transposon annotations.
+- `repeatdb` - The name of a database of repetitive elements in FASTA format to be used for making similarity-based comparisons.
+- `trnadb` - The name of database of tRNA sequences in FASTA format to be use for finding primer-binding sites of LTR retrotransposons. Leave as "TephraDB" (Tephra's custom database) unless you want to provide your own database.
+- `hmmdb` - The name of the HHM database of transposon-related protein profiles. Leave as "TephraDB" (Tephra's custom database) unless you want to provide your own database.
+- `threads` - The number of parallel process you want to run. The threads you use the faster the analysis will run, though this should be set to within the number of threads your computer can handle.
+- `clean` - This boolean (YES|NO) specifies whether to clean up all intermediate files. This should be set to "YES" for all situations except debugging.
+- `debug` - This boolean (YES|NO) specifies whether to increase the verbosity of the logging for debugging purposes. Unless you are trying to debug issues, set to "NO" or the output will be very noisy.
+- `subs_rate` - The per-base substitution rate used for calculating transposon age. If this is unknown, set it to that of a closely related species or model in your system.
