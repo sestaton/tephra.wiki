@@ -110,7 +110,7 @@ You can see that most of the command names start with "find" and these are for f
 
 The 'all' section of the configuration file is the most important because this is where you specify which files you run the analysis on and which files to write the results to. Each entry will be described briefly:
 
--`logfile` - the main file for logging progress and results. This will indicate the result files from each step and allow you to monitor the analysis.
+- `logfile` - the main file for logging progress and results. This will indicate the result files from each step and allow you to monitor the analysis.
 - `genome` - The genome in FASTA format to be used for finding transposons.
 - `outfile` - The name of the GFF3 file to store all of the resulting transposon annotations.
 - `repeatdb` - The name of a database of repetitive elements in FASTA format to be used for making similarity-based comparisons.
