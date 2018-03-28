@@ -107,3 +107,12 @@ You can see that most of the command names start with "find" and these are for f
           - clean:            YES
           - debug:            NO
           - subs_rate:        1e-8
+
+The 'all' section of the configuration file is the most important because this is where you specify which files you run the analysis on and which files to write the results to. Each entry will be described briefly:
+
+ -`logfile` - the main file for logging progress and results. This will indicate the result files from each step and allow you to monitor the analysis.
+- `genome` - the genome in FASTA format to be used for finding transposons.
+- `outfile` - the name of the GFF3 file to store all of the resulting transposon annotations.
+- `repeatdb` - the name of a database of repetitive elements in FASTA format to be used for making similarity-based comparisons.
+- `trnadb` - the name of database of tRNA sequences in FASTA format to be use for finding primer-binding sites of LTR retrotransposons. Leave as "TephraDB" (Tephra's custom database) unless you want to provide your own database.
+- `hmmdb` - the name of the HHM database of transposon-related protein profiles. Leave as "TephraDB" (Tephra's custom database) unless you want to provide your own database.
