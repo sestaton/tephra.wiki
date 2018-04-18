@@ -4,7 +4,7 @@ Before I dive into the usage of Tephra I'd like to briefly explain the intended 
 
 At the root of the distribution is a `config` folder which contains the main Tephra configuration file. This file can viewed on github from [this link](https://raw.githubusercontent.com/sestaton/tephra/master/config/tephra_config.yml). From the command line, you can type the following command to fetch the configuration file:
 
-    wget https://git.io/v5HFq
+    curl -sL -o tephra_config.yml https://git.io/v5HFq
 
 Shown below is the configuration file which I will describe in detail on this page.
 
