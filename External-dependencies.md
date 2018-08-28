@@ -11,7 +11,7 @@ This project uses the following programs:
 <tr><th><a href="http://vmatch.de">Vmatch</a></th><td>Used for family-level classifications and masking</td></tr>
 <tr><th><a href="http://genometools.org">GenomeTools</a></th><td>Used for LTR and TIR discovery</td></tr>
 <tr><th><a href="http://emboss.sourceforge.net/">EMBOSS</a></th><td>Utilities for sequence manipulation and domain finding</td></tr>
-<tr><th><a href="http://htslib.org">Samtools</a></th><td>Used for indexing/extracting sequences</td></tr>
+<tr><th><a href="http://htslib.org">HTSlib</a></th><td>Used for indexing/extracting sequences</td></tr>
 <tr><th><a href="http://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download">BLAST</a></th><td>Used for similarity searches to classify unknown repeats (those that have no recognizable coding domains or motifs)</td></tr>
 <tr><th><a href="https://github.com/sestaton/HMMER2GO">HMMER2GO</a></th><td>Was used to generate the default HMM database</td></tr>
 </table>
