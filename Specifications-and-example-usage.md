@@ -93,6 +93,7 @@ The first thing to notice at the top of this document is the URL of this page wh
            maskref: Mask a reference genome with transposons.
         reannotate: Transfer annotations from a reference set of repeats to Tephra annotations.
            sololtr: Find solo-LTRs in a genome assembly.
+              info: Show version information for all external programs configured and used by Tephra.
 
 You can see that most of the command names start with "find" and these are for finding a particular transposon type. The other commands are for analyzing the transposons that are discovered. The important thing to note is that the command names match the sections in the configuration file, which allows you to tune the parameters for each command. With that point in mind we can now move on to describing the purpose of each line in the configuration. I've separated out each section of this file below.
 
